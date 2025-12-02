@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="index.css">
+    <title>Contador de Dias</title>
+</head>
+<body>
+    <div class="painel">
+        <div class="titulo"><h1 style="font-weight: 450;">Contador de Dias</h1></div>
+       
+        <div class="painelInput" id="PI">
+            <!-- Primeira data -->
+            <div class="data">
+                <div class="dentro">
+                    <label class="label">Dia</label>
+                    <input class="input" type="number" id="dia1" min="1" max="31" step="1">
+                </div>
+                <div class="dentro">
+                    <label class="label">Mês</label>
+                    <input class="input" type="number" id="mes1" min="1" max="12" step="1">
+                </div>
+                <div class="dentro">
+                    <label class="label">Ano</label>
+                    <input class="input" type="number" id="ano1" min="0" step="1">
+                </div>
+            </div>
+            <!-- Segunda data -->
+            <div class="data2" id="data2">
+                <div class="dentro">
+                    <label class="label">Dia</label>
+                    <input class="input" type="number" id="dia2" min="1" max="31" step="1">
+                </div>
+                <div class="dentro">
+                    <label class="label">Mês</label>
+                    <input class="input" type="number" id="mes2" min="1" max="12" step="1">
+                </div>
+                <div class="dentro">
+                    <label class="label">Ano</label>
+                    <input class="input" type="number" id="ano2" min="0" step="1">
+                </div>
+            </div>
+            <button class="BTNCalcular" id="Calcular" onclick="ApertaCalcular()" type="button"><b>CALCULAR</b></button>
+        </div>
+        <!-- Resultado -->
+        <div class="resultado" id="RS" style="display: none;">
+            <table>
+                <tr class="datas">
+                    <td><input class="InputData1" id="dataum" disabled></td>
+                    <td><label><p>—</p></label></td>
+                    <td><input class="InputData2" id="datadois" disabled></td>
+                </tr>
+                <tr>
+                    <td class="lblTabela">ANOS</td>
+                    <td></td>
+                    <td><input class="quantiaTabela" id="resultadoAnos" disabled></td>
+                </tr>
+                <tr>
+                    <td class="lblTabela">MESES</td>
+                    <td></td>
+                    <td><input class="quantiaTabela" id="resultadoMeses" disabled></td>
+                </tr>
+                <tr>
+                    <td class="lblTabela">DIAS</td>
+                    <td></td>
+                    <td><input class="quantiaTabela" id="resultadoDias" disabled></td>
+                </tr>
+                <tr>
+                    <td class="lblTabela">SEMANAS</td>
+                    <td></td>
+                    <td><input class="quantiaTabela" id="resultadoSemanas" disabled></td>
+                </tr>
+                <tr>
+                    <td class="lblTabela">HORAS</td>
+                    <td></td>
+                    <td><input class="quantiaTabela" id="resultadoHoras" disabled></td>
+                </tr>
+            </table>
+            <button class="BTNVoltar" id="btnVoltar" onclick="fechaResultado()" type="button"><b>VOLTAR</b></button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
